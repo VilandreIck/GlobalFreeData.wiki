@@ -35,7 +35,7 @@ With firmographic data, you can tailor marketing content and outreach strategies
 
 ## Aligning Marketing Strategies with Firmographics Insights
 
-[Firmographic data ](https://www.globaldatabase.com/what-is-firmographic-data) should directly inform your campaign strategy. Here’s how:
+[Firmographic data](https://www.globaldatabase.com/what-is-firmographic-data) should directly inform your campaign strategy. Here’s how:
 1. Content Personalization: Use insights to craft industry-specific content. For example, create case studies showcasing how your product helps companies in manufacturing versus those in healthcare.
 2. Account-Based Marketing (ABM): Firmographics power ABM campaigns by targeting specific high-value accounts with personalized outreach.
 3. Sales Enablement: Share firmographic insights with your sales team to improve lead qualification and pitch relevance.
